@@ -1,0 +1,171 @@
+{
+  "status": "completed_verified",
+  "version": "v1.2",
+  "content_version": "120",
+  "completed_at": "2026-12-25",
+  "language_order": [
+    "ja",
+    "zh",
+    "en"
+  ],
+  "active_language": "ja",
+  "installed": true,
+  "apis_stopped": true,
+  "prosody_policy": {
+    "trigger": "question terminal slope >= +1.0 st and excess over original >= +2.0 st",
+    "target": "clamp(original+0.5,0,+1.0) st",
+    "max_depth_st": 8,
+    "accept": "guarded reached target ±0.6 st on delivered Ogg",
+    "fallback": "unguarded question-reference Ogg"
+  },
+  "scope": {
+    "short_question_reference_items": 2861,
+    "short_language_samples": 8583,
+    "long_kept_v1_1": 658
+  },
+  "prosody_overall": {
+    "tested": 8583,
+    "triggered": 2852,
+    "guarded_replaced": 1801,
+    "fallback_partial_improvement": 893,
+    "fallback_rejected": 43,
+    "fallback_ogg_target_drift": 115,
+    "not_triggered": 5716,
+    "kept_question_original": 6782,
+    "original_reference_unavailable": 15
+  },
+  "languages": {
+    "ja": {
+      "status": "passed",
+      "manifest": 3531,
+      "speakable_lines": 3519,
+      "archive_ogg": 4039,
+      "redirect_count": 83,
+      "zip_bytes": 48687255,
+      "zip": "dist/x4_sumika_ja-v1.2.zip",
+      "zip_sha256": "ad6df73766dbcbb0b79a3984fde1e025ec5921e4011b06cec155eb8a1661df4d",
+      "ffprobe_files": 3519,
+      "ffprobe_bad": 0,
+      "md5_bad": 0,
+      "qc": {
+        "total_s": 4742.76,
+        "min_s": 0.2099,
+        "median_s": 1.0562,
+        "max_s": 16.607,
+        "min_rms": 1239.9,
+        "min_peak": 4973.3
+      },
+      "prosody": {
+        "short_tested": 2861,
+        "guarded_replaced": 772,
+        "question_original_fallbacks": 2089,
+        "partial_fallback": 394,
+        "rejected_fallback": 13,
+        "ogg_drift_fallback": 52,
+        "not_triggered": 1625,
+        "original_reference_unavailable": [
+          "20206/201",
+          "20206/301",
+          "20206/401",
+          "20206/601",
+          "20213/600"
+        ],
+        "long_kept_v1_1": 658,
+        "accepted_before_mean_st": 3.661,
+        "accepted_after_mean_st": 0.06,
+        "accepted_mean_reduction_st": 3.601,
+        "accepted_mean_depth_st": 4.784,
+        "accepted_max_depth_st": 8
+      },
+      "prosody_selection_report": "reports/prosody_selection_v1.2.json"
+    },
+    "zh": {
+      "status": "passed",
+      "manifest": 3531,
+      "speakable_lines": 3519,
+      "archive_ogg": 4039,
+      "redirect_count": 83,
+      "zip_bytes": 39364018,
+      "zip": "dist/x4_sumika_zh-v1.2.zip",
+      "zip_sha256": "20b422e6688972487e4ea71fc41f62b1cf38716972254af254628364e9255e1a",
+      "ffprobe_files": 3519,
+      "ffprobe_bad": 0,
+      "md5_bad": 0,
+      "qc": {
+        "total_s": 3959.46,
+        "min_s": 0.2099,
+        "median_s": 0.8603,
+        "max_s": 17.37,
+        "min_rms": 1263.3,
+        "min_peak": 4973.3
+      },
+      "prosody": {
+        "short_tested": 2861,
+        "guarded_replaced": 620,
+        "question_original_fallbacks": 2241,
+        "partial_fallback": 349,
+        "rejected_fallback": 20,
+        "ogg_drift_fallback": 38,
+        "not_triggered": 1829,
+        "original_reference_unavailable": [
+          "20206/201",
+          "20206/301",
+          "20206/401",
+          "20206/601",
+          "20213/600"
+        ],
+        "long_kept_v1_1": 658,
+        "accepted_before_mean_st": 3.466,
+        "accepted_after_mean_st": 0.046,
+        "accepted_mean_reduction_st": 3.42,
+        "accepted_mean_depth_st": 4.609,
+        "accepted_max_depth_st": 8
+      },
+      "prosody_selection_report": "reports/prosody_selection_v1.2.json"
+    },
+    "en": {
+      "status": "passed",
+      "manifest": 3531,
+      "speakable_lines": 3519,
+      "archive_ogg": 4039,
+      "redirect_count": 83,
+      "zip_bytes": 41072906,
+      "zip": "dist/x4_sumika_en-v1.2.zip",
+      "zip_sha256": "d1f157aa142d70eefdea42d8b67bd8148679966ab0a53326a7feddd212d925cf",
+      "ffprobe_files": 3519,
+      "ffprobe_bad": 0,
+      "md5_bad": 0,
+      "qc": {
+        "total_s": 4127.59,
+        "min_s": 0.2099,
+        "median_s": 0.8931,
+        "max_s": 10.443,
+        "min_rms": 1220.5,
+        "min_peak": 4973.3
+      },
+      "prosody": {
+        "short_tested": 2861,
+        "guarded_replaced": 409,
+        "question_original_fallbacks": 2452,
+        "partial_fallback": 150,
+        "rejected_fallback": 10,
+        "ogg_drift_fallback": 25,
+        "not_triggered": 2262,
+        "original_reference_unavailable": [
+          "20206/201",
+          "20206/301",
+          "20206/401",
+          "20206/601",
+          "20213/600"
+        ],
+        "long_kept_v1_1": 658,
+        "accepted_before_mean_st": 3.35,
+        "accepted_after_mean_st": 0.064,
+        "accepted_mean_reduction_st": 3.286,
+        "accepted_mean_depth_st": 4.531,
+        "accepted_max_depth_st": 8
+      },
+      "prosody_selection_report": "reports/prosody_selection_v1.2.json"
+    }
+  }
+}

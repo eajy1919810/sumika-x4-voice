@@ -1,0 +1,102 @@
+{
+  "version": "v1.2",
+  "scope": {
+    "common_short_items": 2861,
+    "languages": [
+      "ja",
+      "zh",
+      "en"
+    ],
+    "tested": 8583,
+    "long_items_keep_v1_1": 658
+  },
+  "policy": {
+    "trigger": "question terminal slope >= +1.0 st and excess over original >= +2.0 st",
+    "target": "clamp(original+0.5,0,+1.0) st",
+    "max_depth_st": 8,
+    "accept": "guarded reached target ±0.6 st on delivered Ogg",
+    "fallback": "unguarded question-reference Ogg"
+  },
+  "overall": {
+    "tested": 8583,
+    "triggered": 2852,
+    "guarded_replaced": 1801,
+    "fallback_partial_improvement": 893,
+    "fallback_rejected": 43,
+    "fallback_ogg_target_drift": 115,
+    "not_triggered": 5716,
+    "kept_question_original": 6782,
+    "original_reference_unavailable": 15
+  },
+  "languages": {
+    "ja": {
+      "tested": 2861,
+      "triggered": 1231,
+      "guarded_replaced": 772,
+      "fallback_partial_improvement": 394,
+      "fallback_rejected": 13,
+      "fallback_ogg_target_drift": 52,
+      "not_triggered": 1625,
+      "original_reference_unavailable": [
+        "20206/201",
+        "20206/301",
+        "20206/401",
+        "20206/601",
+        "20213/600"
+      ],
+      "kept_question_original": 2089,
+      "accepted_before_mean_st": 3.661,
+      "accepted_after_mean_st": 0.06,
+      "accepted_mean_reduction_st": 3.601,
+      "accepted_mean_depth_st": 4.784,
+      "accepted_max_depth_st": 8,
+      "accepted_target_abs_error_max_st": 0.595
+    },
+    "zh": {
+      "tested": 2861,
+      "triggered": 1027,
+      "guarded_replaced": 620,
+      "fallback_partial_improvement": 349,
+      "fallback_rejected": 20,
+      "fallback_ogg_target_drift": 38,
+      "not_triggered": 1829,
+      "original_reference_unavailable": [
+        "20206/201",
+        "20206/301",
+        "20206/401",
+        "20206/601",
+        "20213/600"
+      ],
+      "kept_question_original": 2241,
+      "accepted_before_mean_st": 3.466,
+      "accepted_after_mean_st": 0.046,
+      "accepted_mean_reduction_st": 3.42,
+      "accepted_mean_depth_st": 4.609,
+      "accepted_max_depth_st": 8,
+      "accepted_target_abs_error_max_st": 0.599
+    },
+    "en": {
+      "tested": 2861,
+      "triggered": 594,
+      "guarded_replaced": 409,
+      "fallback_partial_improvement": 150,
+      "fallback_rejected": 10,
+      "fallback_ogg_target_drift": 25,
+      "not_triggered": 2262,
+      "original_reference_unavailable": [
+        "20206/201",
+        "20206/301",
+        "20206/401",
+        "20206/601",
+        "20213/600"
+      ],
+      "kept_question_original": 2452,
+      "accepted_before_mean_st": 3.35,
+      "accepted_after_mean_st": 0.064,
+      "accepted_mean_reduction_st": 3.286,
+      "accepted_mean_depth_st": 4.531,
+      "accepted_max_depth_st": 8,
+      "accepted_target_abs_error_max_st": 0.598
+    }
+  }
+}

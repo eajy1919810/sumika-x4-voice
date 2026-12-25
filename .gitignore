@@ -1,0 +1,9 @@
+# Local runtimes, caches and private data (not part of the publication tree)
+__pycache__/
+*.py[cod]
+_logs/
+runtime/
+*.wav.tmp
+*.part
+.DS_Store
+Thumbs.db
